@@ -1,17 +1,5 @@
-<!-- Banner Image -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=&fontSize=70" width="100%"/>
-</div>
-
-<!-- Animated Name -->
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9CED&center=true&vCenter=true&random=false&width=520&lines=Hello+World!;I'm+Yajushi+Vudatha;Welcome+to+my+GitHub!" alt="Typing SVG" />
-  </a>
-</h1>
-
-<div align="center">
-  <img alt="Developer Pic" src="https://github.com/Subham-Maity/subham-maity/blob/master/src/robot.gif?raw=true" width="350"/>
+  <img src="https://github.com/yajushivudatha/yajushivudatha/raw/main/assets/terminal.gif" alt="Terminal session" width="100%"/>
 </div>
 
 ## 👩‍💻 About Me
@@ -111,6 +99,4 @@ Computer Science student who builds software that retrieves, reasons, and acts. 
 - Backends and REST APIs that can carry an AI product into production
 - Machine learning that leaves the notebook: evaluation, latency, and systems people can rely on
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
-</div>
+<div align="center"><code>// retrieval · reasoning · action</code></div>
